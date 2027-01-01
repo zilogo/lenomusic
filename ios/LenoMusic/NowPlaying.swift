@@ -3,7 +3,8 @@ import SwiftUI
 struct NowPlaying: View {
     @Environment(\.dismiss) var dismiss
     @EnvironmentObject var player: Player
-    @State private var showingLyrics = false, adding = false
+    @State private var showingLyrics = false
+    @State private var adding = false
     var body: some View {
         if let song = player.current {
             GeometryReader { proxy in
